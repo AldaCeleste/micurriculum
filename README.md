@@ -7,4 +7,6 @@ Este repositorio contiene, donde muestro mis antecedentes laborales
 - El detalle de las tareas y pendientes se mantiene en [HISTORIAL.md](HISTORIAL.md).
 
 - Las frases «subí los cambios», «bajá los cambios» y «guardá una versión» siguen las instrucciones de Git de `AGENTS.md` para este repositorio.
-- 2026-12-08: se creó el commit local de los cambios; el `git push` quedó pendiente porque GitHub no pudo autenticar la conexión.
+- 2026-12-08: se creó y publicó el commit `88c2081` en `origin/main`; el reintento de `git push` confirmó `Everything up-to-date`.
+
+- 2026-12-08: se verificó que main quedó sincronizada con origin/main.
