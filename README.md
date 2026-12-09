@@ -10,3 +10,5 @@ Este repositorio contiene, donde muestro mis antecedentes laborales
 - 2026-12-08: se creó y publicó el commit `88c2081` en `origin/main`; el reintento de `git push` confirmó `Everything up-to-date`.
 
 - 2026-12-08: se verificó que main quedó sincronizada con origin/main.
+
+- 2026-12-08: se creó Datos_Alda_Celeste.docx con el nombre y correo indicados.
