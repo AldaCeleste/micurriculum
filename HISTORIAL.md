@@ -49,5 +49,17 @@
 ## Tarea 09 — Subir la página web a GitHub
 **Fecha:** 2026-12-10
 **Pedido:** subir los cambios al repositorio en la nube de GitHub.
-**Qué se hizo:** se creó el commit local `2eeb017` (`Add responsive curriculum webpage`) con `index.html`, el historial y el README. `git push origin main` no pudo conectarse con `github.com:443` desde esta sesión.
-**Qué falta:** ejecutar el push desde una sesión con conexión a GitHub y confirmar que `main` quede sincronizada.
+**Qué se hizo:** se publicó el commit `3fb1920` (`Add responsive curriculum webpage`) con `index.html`, el historial y el README en `origin/main`.
+**Qué falta:** Nada.
+
+## Tarea 10 — Agregar menú y opción para guardar el CV en PDF
+**Fecha:** 2026-12-10
+**Pedido:** agregar un menú hamburguesa y un botón para descargar el currículum en PDF.
+**Qué se hizo:** se agregó navegación desplegable con enlaces a las secciones y un botón que abre el diálogo de impresión del navegador; desde allí se puede elegir “Guardar como PDF”. Se ocultaron los controles al imprimir. Word COM no pudo iniciarse en esta sesión (error 80070520), por eso el PDF se guarda desde el navegador.
+**Qué falta:** Nada.
+
+## Tarea 11 — Publicar las mejoras de navegación y PDF
+**Fecha:** 2026-12-10
+**Pedido:** incorporar al sitio un menú hamburguesa y la opción de guardar el currículum como PDF.
+**Qué se hizo:** se creó el commit local `Add navigation and PDF print option` con los cambios de `index.html`, el historial y el README. El push no pudo conectarse con `github.com:443` desde esta sesión.
+**Qué falta:** publicar el commit local en `origin/main`.
