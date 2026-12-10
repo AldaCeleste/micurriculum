@@ -18,4 +18,6 @@ Este repositorio contiene, donde muestro mis antecedentes laborales
 - 2026-12-10: se creó `index.html`, una página web adaptable para visualizar el currículum.
 - 2026-12-10: se publicó la página web mediante el commit `3fb1920`.
 - 2026-12-10: se agregó menú de navegación y botón para imprimir o guardar el currículum como PDF desde el navegador.
-- 2026-12-10: el commit con esas mejoras quedó pendiente de push por un error de conexión a `github.com:443`.
+- 2026-12-10: se publicaron el menú de navegación y la opción de guardar el CV como PDF mediante el commit `0013dcc`.
+- 2026-12-10: se refinó el diseño de la página con una jerarquía visual más clara y ajustes para celular e impresión.
+- 2026-12-10: la publicación de este último rediseño quedó pendiente por un error de conexión con `github.com:443`.

@@ -61,5 +61,11 @@
 ## Tarea 11 — Publicar las mejoras de navegación y PDF
 **Fecha:** 2026-12-10
 **Pedido:** incorporar al sitio un menú hamburguesa y la opción de guardar el currículum como PDF.
-**Qué se hizo:** se creó el commit local `Add navigation and PDF print option` con los cambios de `index.html`, el historial y el README. El push no pudo conectarse con `github.com:443` desde esta sesión.
-**Qué falta:** publicar el commit local en `origin/main`.
+**Qué se hizo:** se publicó el commit `0013dcc` (`Add navigation and PDF print option`) con los cambios de `index.html`, el historial y el README en `origin/main`.
+**Qué falta:** Nada.
+
+## Tarea 12 — Profesionalizar el diseño de la página
+**Fecha:** 2026-12-10
+**Pedido:** mejorar la presentación visual de la página del currículum.
+**Qué se hizo:** se refinó la paleta y la jerarquía visual, se destacó el resumen profesional, se reorganizaron las tarjetas y la experiencia en una línea de tiempo, y se ajustaron las vistas para celular e impresión. Se conservaron el menú y el botón de PDF. El push de la actualización no pudo conectarse con `github.com:443`.
+**Qué falta:** publicar la actualización en `origin/main` cuando haya conexión con GitHub.
