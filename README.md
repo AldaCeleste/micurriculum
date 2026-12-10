@@ -14,4 +14,6 @@ Este repositorio contiene, donde muestro mis antecedentes laborales
 - 2026-12-08: se creó Datos_Alda_Celeste.docx con el nombre y correo indicados.
 
 - 2026-12-09: se transcribió el CV de `CV Alda Celeste Paez - Catamarca 2.pdf` a `Curriculum_Alda_Celeste.docx`, sin foto ni datos del DNI. El Word `Datos_Alda_Celeste.docx` estaba bloqueado y quedó intacto.
-- 2026-12-09: se creó el commit local `f0d619f` con el currículum; el push a GitHub quedó pendiente por un error de conexión a `github.com:443`.
+- 2026-12-09: se publicó el currículum en GitHub mediante el commit `3ff57c5`; `main` quedó sincronizada con `origin/main`.
+- 2026-12-10: se creó `index.html`, una página web adaptable para visualizar el currículum.
+- 2026-12-10: commit local `2eeb017` con la página web; el push quedó pendiente por un error de conexión a `github.com:443`.

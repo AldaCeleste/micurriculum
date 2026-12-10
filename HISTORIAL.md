@@ -37,5 +37,17 @@
 ## Tarea 07 — Publicar el currículum en GitHub
 **Fecha:** 2026-12-09
 **Pedido:** subir el archivo Word del CV al repositorio de GitHub `mi curriculum`.
-**Qué se hizo:** se creó el commit local `f0d619f` (`Add Alda Celeste curriculum`) con el Word, este historial y el README. El `git push origin main` falló porque no se pudo conectar con `github.com:443`.
-**Qué falta:** publicar el commit en `origin/main` cuando haya conexión con GitHub.
+**Qué se hizo:** se publicó el commit `3ff57c5` (`Add Alda Celeste curriculum`) con el Word, este historial y el README en `origin/main`. `git status` confirmó que la rama quedó sincronizada.
+**Qué falta:** Nada.
+
+## Tarea 08 — Crear una página web para mostrar el currículum
+**Fecha:** 2026-12-10
+**Pedido:** crear una primera página web pequeña para visualizar el currículum.
+**Qué se hizo:** se creó `index.html`, una página adaptable a celular y computadora con perfil, experiencia, estudios, idiomas, herramientas y medios de contacto. No incluye foto ni DNI.
+**Qué falta:** Nada.
+
+## Tarea 09 — Subir la página web a GitHub
+**Fecha:** 2026-12-10
+**Pedido:** subir los cambios al repositorio en la nube de GitHub.
+**Qué se hizo:** se creó el commit local `2eeb017` (`Add responsive curriculum webpage`) con `index.html`, el historial y el README. `git push origin main` no pudo conectarse con `github.com:443` desde esta sesión.
+**Qué falta:** ejecutar el push desde una sesión con conexión a GitHub y confirmar que `main` quede sincronizada.
