@@ -27,3 +27,15 @@
 **Pedido:** crear un archivo Word en esta carpeta con los datos nuevos de Alda Celeste.
 **Qué se hizo:** se creó `Datos_Alda_Celeste.docx` con nombre `Alda Celeste` y correo `aceleste.paez46@gmail.com`, sin agregar otros datos.
 **Qué falta:** Nada.
+
+## Tarea 06 — Pasar el currículum del PDF a Word
+**Fecha:** 2026-12-09
+**Pedido:** copiar el contenido de `CV Alda Celeste Paez - Catamarca 2.pdf` desde Descargas a un documento Word, sin la foto ni los datos del DNI.
+**Qué se hizo:** se extrajo el texto de las 2 páginas del PDF y se creó `Curriculum_Alda_Celeste.docx` con las secciones de perfil, experiencia laboral, estudios, idiomas, computación y datos de interés. No se trasladaron imágenes ni datos del DNI. `Datos_Alda_Celeste.docx` estaba bloqueado por Word (archivo temporal de bloqueo presente), por lo que se conservó intacto y se guardó el CV en un archivo nuevo de esta carpeta.
+**Qué falta:** si se requiere que el contenido quede específicamente dentro de `Datos_Alda_Celeste.docx`, cerrar ese documento en Word y volver a solicitar la actualización.
+
+## Tarea 07 — Publicar el currículum en GitHub
+**Fecha:** 2026-12-09
+**Pedido:** subir el archivo Word del CV al repositorio de GitHub `mi curriculum`.
+**Qué se hizo:** se creó el commit local `f0d619f` (`Add Alda Celeste curriculum`) con el Word, este historial y el README. El `git push origin main` falló porque no se pudo conectar con `github.com:443`.
+**Qué falta:** publicar el commit en `origin/main` cuando haya conexión con GitHub.
